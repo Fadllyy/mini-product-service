@@ -5,5 +5,5 @@ export type Product = {
 };
 
 export function calculateTotal(price: number, qty: number): number {
-  return price + qty;
+  return price * qty;
 }
